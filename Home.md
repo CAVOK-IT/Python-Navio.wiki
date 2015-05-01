@@ -22,7 +22,7 @@ This extension is in pre-alpha state. It is in no way stable and guaranteed to w
 
 ## Documentation
  * [Installation & Basic Usage](Basic-Usage)
- * [Detailed Config & Setup](Detailed-Config)
+ * [Importing, Setup and Initialization](Import-Setup-and-Init)
  * [IMU](IMU)
  * [ADC](ADC)
  * [Baro/temp](BARO)
