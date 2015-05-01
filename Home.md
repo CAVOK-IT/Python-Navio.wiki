@@ -21,12 +21,11 @@ This extension is in pre-alpha state. It is in no way stable and guaranteed to w
  * Proper calibration for gyroscopes/accelerometers/magnetometer
 
 ## Documentation
- * [Installation](install)
- * [Basic usage](basic-usage)
- * [IMU](imu)
- * [ADC](adc)
- * [Baro/temp](baro)
- * [GPS](gps)
- * [FRAM](fram)
- * [LED / PWM](pwm)
+ * [Installation & Basic Usage](Basic-Usage)
+ * [IMU](IMU)
+ * [ADC](ADC)
+ * [Baro/temp](BARO)
+ * [GPS](GPS)
+ * [FRAM](FRAM)
+ * [LED / PWM](PWM)
  
