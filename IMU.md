@@ -1,5 +1,5 @@
 # Python-Navio
-## ADC
+## IMU
 ### Basic Usage
 ```python
 >>> import navio
