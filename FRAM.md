@@ -17,7 +17,7 @@ b'abcdefg'
 ```
 
 ### Methods and properties
-_instance method_ FRAM_read(_address_, _length_)  
+_instance method_ **FRAM_read**(_address_, _length_)  
  > Reads _length_ bytes from FRAM, starting at location _address_.  
  >  
  > Returns: (read-only bytes-like object) Data read from FRAM.  
@@ -25,10 +25,10 @@ _instance method_ FRAM_read(_address_, _length_)
    * address: (int) Memory address to start the read from. Valid addresses range from 0 to 511.  
    * length: (int) Number of bytes to read. Maximum 127 bytes can be read at once.  
  > _raises **ValueError**_ if you try to read more than 127 bytes at once.  
- > _raises **ValueError**_ if you try to read beyond the FRAM boundary.
+ > _raises **ValueError**_ if you try to read beyond the FRAM boundary.  
  > _raises **IOError**_ if there is an error reading the data.
 
-_instance method_ FRAM_write(_address_, _data_)  
+_instance method_ **FRAM_write**(_address_, _data_)  
  > Writes _data_ to FRAM, starting at address _address_.
  >  
  > Returns: _**None**_  
