@@ -19,7 +19,7 @@ _instance method_ **ADC_set_mux_mode**(mux_mode)
  >  
  > Returns: ***None***  
  > Parameters:
- >  * mux_mode: (int) One of the _MUX Mode_ constants defined below.  
+ >  * _mux_mode_: (int) One of the _MUX Mode_ constants defined below.  
  >
  > _raises_ ***ValueError*** if an invalid mode is passed as the argument.  
 
@@ -33,7 +33,7 @@ _instance method_ **ADC_set_gain**(gain)
  >  
  > Returns: ***None***  
  > Parameters:
- >  * gain: (int) One of the _Gain_ constants defined below.
+ >  * _gain_: (int) One of the _Gain_ constants defined below.
  >
  > _raises_ ***ValueError*** if an invalid gain is passed as the argument.
 
@@ -47,7 +47,7 @@ _instance method_ **ADC_set_mode**(mode)
  >  
  > Returns: ***None***  
  > Parameters:
- >  * mux_mode: (int) One of the _Mode_ constants defined below.  
+ >  * _mode_: (int) One of the _Mode_ constants defined below.  
  >
  > _raises_ ***ValueError*** if an invalid mode is passed as the argument.  
 
@@ -61,7 +61,7 @@ _instance method_ **ADC_set_rate**(rate)
  >
  > Returns: ***None***  
  > Parameters:
- >  * mux_mode: (int) One of the _Rate_ constants defined below.  
+ >  * _rate_: (int) One of the _Rate_ constants defined below.  
  >
  > _raises_ ***ValueError*** if an invalid mode is passed as the argument.  
 
