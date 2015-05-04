@@ -14,11 +14,12 @@ This extension is in pre-alpha state. It is in no way stable and guaranteed to w
  * RGB-LED / PWM output
 
 ##### Planned
+ * Implement callback support for time consuming operations (like waiting for GPS messages).
  * Futaba SBUS input/decoding
  * PPM input/decoding
- * GPS config
+ * GPS config writing
  * IMU magnetometer/compass
- * Proper calibration for gyroscopes/accelerometers/magnetometer
+ * Proper calibration routines for gyroscopes/accelerometers/magnetometer
 
 ## Documentation
  * [Installation & Basic Usage](Basic-Usage)
