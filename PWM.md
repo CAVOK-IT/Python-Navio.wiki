@@ -7,7 +7,7 @@
 >>> nio.PWM_set_led(0, 255, 0)      # green
 >>> nio.PWM_set_led(0, 0, 255)      # blue
 >>> nio.PWM_set_led(125, 125, 125)  # approx half-intensity white
->>> nio.PWM_set_led()        # off
+>>> nio.PWM_set_led()               # off
 
 >>> # Set PWM output
 >>> # Available channels is 1 - 13
