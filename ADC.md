@@ -77,7 +77,7 @@ _instance method_ **ADC_read_all**()
 
 #### Constants
 ###### Gain
-|      GAIN      |    Full-Scale range (V)   |
+|      gain      |    Full-Scale Range (V)   |
 | -------------- | ------------------------- |
 |  `ADC_GAIN_0`  |        ± 6.144V           |  
 |  `ADC_GAIN_1`  |        ± 4.096V (default) |
@@ -88,7 +88,7 @@ _instance method_ **ADC_read_all**()
 Warining: Read the [datasheet](http://www.ti.com/lit/ds/symlink/ads1115.pdf) and [Emlid documentation](http://docs.emlid.com/) for the allowable input voltage range. In no event should more than VDD + 0.3V be applied to the ADC.
 
 ###### MUX Mode
-|       MUX Mode      |            Inputs             |
+|        mode         |            Inputs             |
 | ------------------- | ----------------------------- |
 | `ADC_MUX_AIN0_AIN1` | pos = A0, neg = A1            |
 | `ADC_MUX_AIN0_AIN3` | pos = A0, neg = A3            |
@@ -100,13 +100,13 @@ Warining: Read the [datasheet](http://www.ti.com/lit/ds/symlink/ads1115.pdf) and
 | `ADC_MUX_AIN3_GND`  | pos = A3, neg = GND           |
 
 ###### Mode
-|       mode        |    Operating mode     |
+|       mode        |    Operating Mode     |
 | ----------------- | --------------------- |
 |  `ADC_MODE_CONT`  | continuous conversion |
 | `ADC_MODE_SINGLE` | single-shot (default) |
 
 ###### Rate
-|      rate      | Data rate (sps) |
+|      rate      | Data-Rate (sps) |
 | -------------- | --------------- |
 | `ADC_RATE_8`   |     8           |
 | `ADC_RATE_16`  |    16           |
