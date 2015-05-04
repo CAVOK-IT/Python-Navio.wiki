@@ -36,8 +36,8 @@ _instance method_ **FRAM_write**(_address_, _data_)
    * address: (int) Memory address to start writing at. Valid addresses range from 0 to 511.  
    * data: (bytes-like object) Data to write. Maximum 127 bytes can be written at once.  
  > _raises **ValueError**_ if you try to write more than 127 bytes at once.  
- > _raises **ValueError**_ if you try to write beyond the FRAM boundary. 
- > _raises **IOError**_ if there is an error writing to the FRAM. 
+ > _raises **ValueError**_ if you try to write beyond the FRAM boundary.  
+ > _raises **IOError**_ if there is an error writing to the FRAM.  
 
 _instance method_ **FRAM_clear**()
  > Clears all data stored in FRAM.  
