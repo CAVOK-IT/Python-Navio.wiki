@@ -55,7 +55,7 @@ _instance method_ **PWM_set_pulse**(_channel_, _length_ = 0, _offset_ = 0)
  > _raises **ValueError**_ if _length_ < 0 or _length_ > 4095.  
 
 _instance method_ **PWM_set_pulse_ms**(_channel_, _ms_)  
- > Set the PWM pulse length in ms for the specified channel.  
+ > Set the PWM pulse length in milliseconds for the specified channel.  
  >  
  > Returns: _**None**_  
  > Parameters:  
@@ -65,7 +65,7 @@ _instance method_ **PWM_set_pulse_ms**(_channel_, _ms_)
  > _raises **ValueError**_ if _channel_ < 1 or _channel_ > 13 (will _raise **OverflowError**_ if channel > 254 or negative).  
 
 _instance method_ **PWM_set_pulse_us**(_channel_, _us_)  
- > Set the PWM pulse length in us for the specified channel.
+ > Set the PWM pulse length in microseconds for the specified channel.
  >  
  > Returns: _**None**_  
  > Parameters:  
