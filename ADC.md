@@ -31,7 +31,7 @@ _instance method_ **ADC_get_gain**()
 _instance method_ **ADC_set_gain**(gain)  
  > Sets the ADC gain.  
  >  
- > Returns: ***None***
+ > Returns: ***None***  
  > Parameters:
  >  * gain: (int) One of the _Gain_ constants defined below.
  >
