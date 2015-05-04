@@ -2,6 +2,8 @@
 ## PWM / LED
 ### Basic Usage
 ```python
+>>> import navio
+>>> nio = navio.Navio()
 >>> # Set LED RGB value
 >>> nio.PWM_set_led(255, 0, 0)      # red
 >>> nio.PWM_set_led(0, 255, 0)      # green
