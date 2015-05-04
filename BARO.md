@@ -10,6 +10,6 @@
 
 ### Methods and properties
 _instance method_ **BARO_get_temp_and_press**()
- > Get calculated temperature (in degrees Celsius) and pressure (in mbar).  
+ > Gets calculated temperature (in degrees Celsius) and pressure (in mbar).  
  >  
  > Returns: (dict) Measured pressure and temperature.
