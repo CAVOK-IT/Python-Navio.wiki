@@ -1,7 +1,8 @@
 # Python-Navio
 ### Importing
     >>> import navio
-    >>> # import the constants you need. Check navio.__dict__ for all available options.
+    >>> # import the constants you need. Check 
+    ... # navio.__dict__ for all available options.
     >>> from navio import RPI_MODEL_A, BANANA_PI, BIT_COMPONENTS_GPS, BIT_COMPONENTS_IMU
 
 ### Setup and Initialization
