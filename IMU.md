@@ -1,5 +1,3 @@
-# Python-Navio
-## IMU
 ### Basic Usage
 ```python
 >>> import navio
