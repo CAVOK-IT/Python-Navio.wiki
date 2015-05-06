@@ -10,11 +10,11 @@
 
 ### Methods and properties
 _instance method_ **IMU_get_motion6**()  
- > Gets IMU gyroscope and accelerometer data.  
+ > Gets IMU accelerometer and gyroscope data.  
  >  
- > Returns: (tuple of tuples of floats) Accelerometer and gyroscope readings.  
+ > Returns: (tuple of tuples of floats) Accelerometer and gyroscope readings in the format `((ax, ay, az), (gx, gy, gz))`.  
 
 _instance method_ **IMU_get_motion9**()  
- > Gets IMU gyro, accelerometer and magnetometer data.  
+ > Gets IMU accelerometer, gyroscope and magnetometer data.  
  >  
- > Returns: (tuple of tuples of floats) Accelerometer, gyroscope and magnetometer readings.  
+ > Returns: (tuple of tuples of floats) Accelerometer, gyroscope and magnetometer readings in the format `((ax, ay, az), (gx, gy, gz), (mx, my, mz))`.  
