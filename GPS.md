@@ -1,5 +1,3 @@
-# Python-Navio
-## GPS
 ### Basic Usage
 ```python
 >>> import navio
