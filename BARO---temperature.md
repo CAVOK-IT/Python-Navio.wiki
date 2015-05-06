@@ -1,5 +1,3 @@
-# Python-Navio
-## Baro / temperature
 ### Basic Usage
 ```python
 >>> import navio
