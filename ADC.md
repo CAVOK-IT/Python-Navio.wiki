@@ -1,5 +1,3 @@
-# Python-Navio
-## ADC
 ### Basic Usage
 ```python
 >>> import navio
