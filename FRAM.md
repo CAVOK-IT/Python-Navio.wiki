@@ -1,5 +1,3 @@
-# Python-Navio
-## FRAM
 ### Basic Usage
 ```python
 >>> import navio
