@@ -2,7 +2,7 @@
     >>> import navio
     >>> # import the constants you need. Check 
     ... # navio.__dict__ for all available options.
-    >>> from navio import RPI_MODEL_A, BANANA_PI, BIT_COMPONENTS_GPS, BIT_COMPONENTS_IMU
+    >>> from navio import RPI_MODEL_A, BANANA_PI, BIT_COMPONENTS_GPS, BIT_COMPONENTS_IMU, NAVIO_RAW
 
 ### Setup and Initialization
 navio.**Navio**(_rpi_model =_ RPI_MODEL_B_2, _enabled_components =_ BIT_COMPONENTS_ALL)  
@@ -15,8 +15,8 @@ Create an instance of the Navio class. Only one instance should exist at a time.
     >>> # OR
     >>> nio = navio.Navio(BANANA_PI)      # for Banana Pi
     >>> # OR
-    >>> # model A, only enable GPS and IMU:
-    >>> nio = navio.Navio(rpi_model=RPI_MODEL_A, enabled_components=BIT_COMPONENTS_GPS|BIT_COMPONENTS_IMU)
+    >>> # Rpi model A, Navio RAW, only enable GPS and IMU:
+    >>> nio = navio.Navio(rpi_model=RPI_MODEL_A, navio_model=NAVIO_RAW, enabled_components=BIT_COMPONENTS_GPS|BIT_COMPONENTS_IMU)
     >>> # etc.
 
 ##### Constants
@@ -27,6 +27,11 @@ Create an instance of the Navio class. Only one instance should exist at a time.
   `RPI_MODEL_B_PLUS`  
   `RPI_MODEL_B_2`  
   `BANANA_PI`
+
+###### navio_model
+  `NAVIO`  
+  `NAVIO_RAW`  
+  `NAVIO_PLUS`  
 
 ###### enabled_components
   `BIT_COMPONENTS_GPS`  
