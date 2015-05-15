@@ -12,10 +12,10 @@ This extension is in pre-alpha state. It is in no way stable and guaranteed to w
  * FRAM read/write
  * GPS read-only
  * RGB-LED / PWM output
+ * Futaba SBUS input/decoding
 
 ##### Planned
  * Implement callback support for time consuming operations (like waiting for GPS messages).
- * Futaba SBUS input/decoding
  * PPM input/decoding
  * GPS config writing
  * IMU magnetometer/compass
@@ -30,4 +30,5 @@ This extension is in pre-alpha state. It is in no way stable and guaranteed to w
  * [GPS](GPS)
  * [FRAM](FRAM)
  * [LED / PWM](PWM)
+ * [PPM / SBUS](PPM)
  
