@@ -1,3 +1,6 @@
+#### Note
+I currently only own a Navio RAW, which has a different FRAM chip than the Navio+. The code should be compatible with the FRAM chip on the Navio+, but you cannot use the extra storage offered by that version. I will update this a.s.a.p.
+
 ### Basic Usage
 ```python
 >>> import navio
