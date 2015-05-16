@@ -30,5 +30,5 @@ This extension is in pre-alpha state. It is in no way stable and guaranteed to w
  * [GPS](GPS)
  * [FRAM](FRAM)
  * [LED / PWM](PWM)
- * [PPM / SBUS](PPM)
+ * [PPM / SBUS](PPM-&-SBUS)
  
