@@ -22,6 +22,7 @@ _instance method_ **FRAM_read**(_address_, _length_)
  > Parameters:  
    * _address_: (int) Memory address to start the read from. Valid addresses range from 0 to 511.  
    * _length_: (int) Number of bytes to read. Maximum 127 bytes can be read at once.  
+ >  
  > _raises **ValueError**_ if you try to read more than 127 bytes at once.  
  > _raises **ValueError**_ if you try to read beyond the FRAM boundary.  
  > _raises **IOError**_ if there is an error reading the data.
@@ -33,6 +34,7 @@ _instance method_ **FRAM_write**(_address_, _data_)
  > Parameters:  
    * _address_: (int) Memory address to start writing at. Valid addresses range from 0 to 511.  
    * _data_: (bytes-like object) Data to write. Maximum 127 bytes can be written at once.  
+ >  
  > _raises **ValueError**_ if you try to write more than 127 bytes at once.  
  > _raises **ValueError**_ if you try to write beyond the FRAM boundary.  
  > _raises **IOError**_ if there is an error writing to the FRAM.  
@@ -41,6 +43,7 @@ _instance method_ **FRAM_clear**()
  > Clears all data stored in FRAM.  
  >  
  > Returns: _**None**_  
+ >  
  > _raises **IOError**_ if there is an error clearing the FRAM.
 
 _instance method_ **FRAM_test**()  
