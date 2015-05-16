@@ -40,6 +40,7 @@ Create an instance of the Navio class. Only one instance should exist at a time.
   `BIT_COMPONENTS_PWM`  
   `BIT_COMPONENTS_ADC`  
   `BIT_COMPONENTS_FRAM`  
+  `BIT_COMPONENTS_PPM`  
   `BIT_COMPONENTS_ALL` 
 
 ###### rc_input_signal  
