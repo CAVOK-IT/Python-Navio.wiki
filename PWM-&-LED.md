@@ -1,5 +1,3 @@
-# Python-Navio
-## PWM / LED
 ### Basic Usage
 ```python
 >>> import navio
