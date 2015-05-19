@@ -45,4 +45,5 @@ Create an instance of the Navio class. Only one instance should exist at a time.
 
 ###### rc_input_signal  
   `RC_MODE_PPM`  
+  `RC_MODE_PPM_RAW`  
   `RC_MODE_SBUS`  
