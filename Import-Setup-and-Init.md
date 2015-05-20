@@ -1,24 +1,27 @@
 ### Importing
-    >>> import navio
-    >>> # import the constants you need. Check 
-    ... # navio.__dict__ for all available options.
-    >>> from navio import RPI_MODEL_A, BANANA_PI, BIT_COMPONENTS_GPS, BIT_COMPONENTS_IMU, NAVIO_RAW
+```python
+ >>> import navio
+ >>> # import the constants you need. Check 
+ ... # navio.__dict__ for all available options.
+ >>> from navio import RPI_MODEL_A, BANANA_PI, BIT_COMPONENTS_GPS, BIT_COMPONENTS_IMU, NAVIO_RAW
+```
 
 ### Setup and Initialization
-navio.**Navio**(_rpi_model =_ RPI_MODEL_B_2, _navio_model =_ NAVIO_PLUS, _enabled_components =_ BIT_COMPONENTS_ALL,  _rc_input_signal =_ RC_MODE_PPM)  
+navio.**Navio**(_rpi_model =_ RPI_MODEL_B_2, _navio_model =_ NAVIO_PLUS, _rc_input_signal =_ RC_MODE_PPM, _enabled_components =_ BIT_COMPONENTS_ALL)  
 
 Create an instance of the Navio class. Only one instance should exist at a time. If you try to create another instance, you will instead get a reference to the already created one.
 
-    >>> nio = navio.Navio()               # for RPi 2 model B (default)
-    >>> # OR
-    >>> nio = navio.Navio(RPI_MODEL_A)    # for RPi model A
-    >>> # OR
-    >>> nio = navio.Navio(BANANA_PI)      # for Banana Pi
-    >>> # OR
-    >>> # Rpi model A, Navio RAW, only enable GPS and PPM:
-    >>> nio = navio.Navio(rpi_model=RPI_MODEL_A, navio_model=NAVIO_RAW, enabled_components=BIT_COMPONENTS_GPS|BIT_COMPONENTS_PPM, rc_input_signal=RC_MODE_PPM)
-    >>> # etc.
-
+```python
+ >>> nio = navio.Navio()               # for RPi 2 model B (default)
+ >>> # OR
+ >>> nio = navio.Navio(RPI_MODEL_A)    # for RPi model A
+ >>> # OR
+ >>> nio = navio.Navio(BANANA_PI)      # for Banana Pi
+ >>> # OR
+ >>> # Rpi model A, Navio RAW, only enable GPS and PPM:
+ >>> nio = navio.Navio(rpi_model=RPI_MODEL_A, navio_model=NAVIO_RAW, rc_input_signal=RC_MODE_PPM, enabled_components=BIT_COMPONENTS_GPS|BIT_COMPONENTS_PPM)
+ >>> # etc.
+```
 ##### Constants
 ###### rpi_model
   `RPI_MODEL_A`  
