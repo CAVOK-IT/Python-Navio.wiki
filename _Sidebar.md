@@ -1,1 +1,2 @@
-[Home](wiki)
+[Home]()
+[Import, init & setup]()
