@@ -4,7 +4,7 @@
 [Basic usage](Basic-Usage)  
 ***  
 [ADC](ADC)  
-[Temp / Baro](BARO)  
+[Baro / Temp](BARO)  
 [FRAM](FRAM)  
 [GPS](GPS)  
 [IMU](IMU)  
