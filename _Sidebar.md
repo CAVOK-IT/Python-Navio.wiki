@@ -1,2 +1,2 @@
 [Home]()
-[Import, init & setup]()
+[Import, init & setup](Import-Setup-and-Init)
