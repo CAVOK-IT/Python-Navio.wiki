@@ -20,7 +20,7 @@ _instance method_ **FRAM_read**(_address_, _length_)
  >  
  > Returns: (read-only bytes-like object) Data read from FRAM.  
  > Parameters:  
-   * _address_: (int) Memory address to start the read from. Valid addresses range from 0 to 511.  
+   * _address_: (int) Memory address to start the read from. Valid addresses range from 0 to 511 for Navio/Navio RAW and 0 to 32767 for Navio+.    
    * _length_: (int) Number of bytes to read. Maximum 127 bytes can be read at once.  
  >  
  > _raises **ValueError**_ if you try to read more than 127 bytes at once.  
@@ -32,7 +32,7 @@ _instance method_ **FRAM_write**(_address_, _data_)
  >  
  > Returns: _**None**_  
  > Parameters:  
-   * _address_: (int) Memory address to start writing at. Valid addresses range from 0 to 511.  
+   * _address_: (int) Memory address to start writing at. Valid addresses range from 0 to 511 for Navio/Navio RAW and 0 to 32767 for Navio+.  
    * _data_: (bytes-like object) Data to write. Maximum 127 bytes can be written at once.  
  >  
  > _raises **ValueError**_ if you try to write more than 127 bytes at once.  
