@@ -15,7 +15,7 @@ Create an instance of the Navio class. Only one instance should exist at a time.
     >>> # OR
     >>> nio = navio.Navio(BANANA_PI)      # for Banana Pi
     >>> # OR
-    >>> # Rpi model A, Navio RAW, only enable GPS and IMU:
+    >>> # Rpi model A, Navio RAW, only enable GPS and PPM:
     >>> nio = navio.Navio(rpi_model=RPI_MODEL_A, navio_model=NAVIO_RAW, enabled_components=BIT_COMPONENTS_GPS|BIT_COMPONENTS_PPM, rc_input_signal=RC_MODE_PPM)
     >>> # etc.
 
